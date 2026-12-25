@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Zahraa 👋
+### Cloud Support & Junior Cloud / Security Specialist
 
-<!--
-**Zahraa-Elyamami/Zahraa-Elyamami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I combine an academic foundation in **Applied Physics**, hands-on experience in **IT Technical Support & Software QA**, and intensive **AWS Cloud & Cybersecurity** training to build, secure, and troubleshoot resilient cloud infrastructure.
 
-Here are some ideas to get you started:
+- ☁️ **Focus Areas:** AWS VPC Networking, High-Availability Architectures, Linux System Administration, & Cloud Security
+- 🛠️ **Hands-On Approach:** Documenting real-world AWS lab implementations, least-privilege firewall chaining, and live failover testing
+- 📍 **Location:** California Bay Area (Open to Remote, Hybrid, & On-Site Cloud / Technical Support roles)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔧 Technical Skills
+
+- **Cloud (AWS):** VPC (Subnets, Route Tables, IGW, NAT Gateway), EC2, Application Load Balancer (ALB), Auto Scaling, IAM, S3, CloudWatch, Security Groups & NACLs
+- **Operating Systems & CLI:** Linux (Amazon Linux 2023, Ubuntu / WSL), Windows OS
+- **Security & Monitoring:** Least-Privilege Networking, Incident Response Fundamentals, SIEM Concepts (Splunk, Chronicle), Vulnerability Assessment
+- **Support & QA Operations:** Technical Troubleshooting, Root-Cause Analysis, Ticketing Workflows, Software Testing & Test Case Execution, Python Fundamentals
+
+---
+
+### 📜 Certifications & Technical Training
+
+- **AWS re/Start Cloud Computing Program** – *Per Scholas*
+- **Google Cybersecurity Professional Certificate**
+- **Google AI Essentials Certificate**
+- **B.S. in Applied Physics**
+
+---
+
+### 📂 Featured AWS Architecture Projects 
+
+1. **AWS Multi-AZ High-Availability Web Architecture** – Fault-tolerant web tier across two Availability Zones using an internet-facing ALB, isolated private EC2 subnets, NAT Gateway, EC2 User Data bootstrapping, and live outage failover verification.
+2. **AWS VPC Private Subnet Isolation & Bastion Host** – Defense-in-depth VPC network isolating backend workloads with chained Security Groups and two-hop SSH access via a public jump host from Ubuntu WSL.
+
+---
+
+### 🤝 Connect With Me
+- **LinkedIn:** https://www.linkedin.com/in/zahraa-elyamami/
