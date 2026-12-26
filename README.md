@@ -31,6 +31,7 @@ I combine an academic foundation in **Applied Physics**, hands-on experience in 
 
 1. **AWS Multi-AZ High-Availability Web Architecture** – Fault-tolerant web tier across two Availability Zones using an internet-facing ALB, isolated private EC2 subnets, NAT Gateway, EC2 User Data bootstrapping, and live outage failover verification.
 2. **AWS VPC Private Subnet Isolation & Bastion Host** – Defense-in-depth VPC network isolating backend workloads with chained Security Groups and two-hop SSH access via a public jump host from Ubuntu WSL.
+3. **AWS CLI S3 Security, Recovery & CloudWatch Incident Alerting** – Locked-down S3 backup storage managed via AWS CLI v2 (Ubuntu WSL) with versioned Delete Marker recovery, paired with 1-minute EC2 CloudWatch CPU alarms and automated SNS incident email alerts.
 
 ---
 
