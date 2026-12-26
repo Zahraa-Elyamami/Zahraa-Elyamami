@@ -22,7 +22,7 @@ I combine an academic foundation in **Applied Physics**, hands-on experience in 
 
 - **AWS re/Start Cloud Computing Program** – *Per Scholas*
 - **Google Cybersecurity Professional Certificate**
-- **Google AI Essentials Certificate**
+- **Google AI Professional Certificate**
 - **B.S. in Applied Physics**
 
 ---
